@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+groq
+python-dotenv
+ipykernel
+streamlit
