@@ -32,6 +32,7 @@ All numerical calculations are executed deterministically in Python/Pandas over 
    Receives only the verified JSON tool output (`temperature = 0.1`) and explains the findings with INR figures, reporting periods, and CSV citations.
 
 ## Project Structure
+```text
 cashpilot-ai/
 ├── data/
 │   ├── bill_payments.csv                     # Supplier payment events (246 rows)
@@ -56,27 +57,35 @@ cashpilot-ai/
 ├── .gitignore                                # Excludes .env, .venv, __pycache__
 ├── requirements.txt                          # Python dependencies
 └── README.md                                 # Project documentation
+```
 
 ## Setup & Usage
 1. Clone the repository:
-   git clone https://github.com/Tonyrakesh/cashpilot-ai.git
+   ```bash
+   git clone [https://github.com/Tonyrakesh/cashpilot-ai.git](https://github.com/Tonyrakesh/cashpilot-ai.git)
    cd cashpilot-ai
-
+   ```
 2. Create and activate a virtual environment (Windows PowerShell):
+   ```powershell
    python -m venv .venv
    .\.venv\Scripts\Activate.ps1
-
+   ```
 3. Install dependencies:
+   ```bash
    pip install -r requirements.txt
-
+   ```
 4. Create a `.env` file in the project root:
+   ```env
    GROQ_API_KEY=your_groq_api_key_here
-
+   ```
 5. Run the Streamlit dashboard:
+   ```bash
    streamlit run app.py
-
+   ```
 6. Run the evaluation suite:
+   ```bash
    python tests/eval_questions.py
+   ```
 
 ## Evaluation
 `tests/eval_questions.py` validates single-turn routing, multi-turn follow-up resolution, and Responsible AI guardrails:
