@@ -1,3 +1,4 @@
+#Streamlit application for CashPilot AI: Conversational Financial Intelligence & Cash Flow Analyst
 from dotenv import load_dotenv
 import streamlit as st
 from src.finance_engine import AS_OF_DATE, FinanceEngine
